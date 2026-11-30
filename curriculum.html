@@ -139,9 +139,7 @@ section + section { border-top: 1px solid var(--line); }
 .phone-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .phone { font-family: var(--font-display); font-size: clamp(2rem, 7vw, 2.8rem); color: var(--yellow); letter-spacing: 0.02em; user-select: all; font-variant-numeric: tabular-nums; text-decoration: none; }
 .phone:link, .phone:visited { color: var(--yellow); }
-#copy-phone { font: inherit; font-size: 0.9rem; font-weight: 700; background: transparent; color: var(--hero-fg); border: 1px solid rgba(255,255,255,0.45); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
-#copy-phone:hover { background: rgba(255,255,255,0.1); }
-#copy-phone:focus-visible, a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 .addr { display: grid; gap: 2px; font-size: 0.95rem; }
 .addr b { color: var(--hero-fg); }
 footer { padding-block: 20px; font-size: 0.8rem; color: var(--muted); }
@@ -342,7 +340,6 @@ footer { padding-block: 20px; font-size: 0.8rem; color: var(--muted); }
     <p>방문 상담은 예약제로 운영합니다. 전화로 먼저 연락 주세요.</p>
     <div class="phone-row">
       <a class="phone" id="phone" href="tel:0314442223">031-444-2223</a>
-      <button type="button" id="copy-phone">번호 복사</button>
     </div>
     <div class="addr">
       <b>경기도 안양시 만안구 안양천서로 229, 302호 (다이소 건물)</b>
@@ -352,22 +349,6 @@ footer { padding-block: 20px; font-size: 0.8rem; color: var(--muted); }
 </section>
 <footer><div class="wrap">© 수학이 만드는 세상 · 2027학년도 커리큘럼 안내</div></footer>
 
-<script>
-(function () {
-  var btn = document.getElementById('copy-phone');
-  var num = document.getElementById('phone');
-  function selectNum() {
-    var r = document.createRange(); r.selectNodeContents(num);
-    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-  }
-  btn.addEventListener('click', function () {
-    var done = function () { btn.textContent = '복사됨'; setTimeout(function () { btn.textContent = '번호 복사'; }, 1800); };
-    try {
-      navigator.clipboard.writeText(num.textContent).then(done, function () { selectNum(); btn.textContent = '번호를 길게 눌러 복사하세요'; });
-    } catch (e) { selectNum(); btn.textContent = '번호를 길게 눌러 복사하세요'; }
-  });
-})();
-</script>
 
 </body>
 </html>
