@@ -106,6 +106,10 @@ h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.4; }
 .grade.hot .tag { background: var(--yellow); color: #151a3e; }
 .grade p { color: var(--muted); font-size: .95rem; }
 .grade .meta { font-size: .88rem; color: var(--fg); border-top: 1px dashed var(--line); padding-top: 10px; margin-top: 4px; }
+.grade .meta.subj { display: grid; gap: 6px; }
+.lbl { display: inline-block; font-style: normal; font-size: .74rem; font-weight: 700; line-height: 1; padding: 4px 8px; border-radius: 999px; margin-right: 8px; vertical-align: 1px; }
+.lbl.sn { background: var(--navy); color: #fff; }
+.lbl.ns { background: var(--yellow); color: var(--navy-ink); }
 .more { margin-top: 28px; text-align: center; }
 @media (max-width: 860px) { .grades { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .grades { grid-template-columns: 1fr; } }
@@ -201,10 +205,10 @@ footer b { color: #fff; }
     </button>
     <ul class="menu">
       <li><a href="#about">학원 소개</a></li>
-      <li><a href="#director">원장 소개</a></li>
+      <li><a href="#method">수만세 학습법</a></li>
       <li><a href="#curriculum">커리큘럼</a></li>
       <li><a href="tuition.html">교습비</a></li>
-      <li><a href="#method">수업 방식</a></li>
+      <li><a href="#director">대표 원장</a></li>
       <li><a href="#location">오시는 길</a></li>
       <li class="call"><a href="tel:0314442223">상담 031-444-2223</a></li>
     </ul>
@@ -216,7 +220,7 @@ footer b { color: #fff; }
     <div>
       <span class="badge">2027 반 편성 상담 중</span>
       <h1>고3 대입까지<br><em>함께하는</em> 수학학원</h1>
-      <p>초등부터 고3까지, 각 분야 전문 선생님이 한 흐름으로 지도합니다. 2005년 김범수수학학원으로 시작해 20년 넘게 안양 학생들과 함께했습니다.</p>
+      <p>초등부터 고3까지 한 흐름으로. 진단으로 빈틈을 찾고, 채운 뒤에 진도를 나가는 <span style="white-space:nowrap">수만세 4단계 학습법</span>으로 지도합니다.</p>
       <div class="ctas">
         <a class="btn btn-yellow" href="tel:0314442223">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
@@ -236,7 +240,7 @@ footer b { color: #fff; }
       <p class="lead">수학이 만드는 세상(수만세)은 고3 대입까지 함께하는 수학학원입니다. 각 분야별 전문 선생님으로 구성해 학생 한 명 한 명의 수학 학습을 효율적으로 관리합니다.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>2005</b><span>김범수수학학원으로 시작</span></div>
+      <div class="stat"><b>2005</b><span>안양에서 학원 개원</span></div>
       <div class="stat"><b>20년+</b><span>안양 고등부 대입 지도</span></div>
       <div class="stat"><b>5명 내외</b><span>중·고등부 한 반 소수 정원</span></div>
       <div class="stat"><b>초등~고3</b><span>한 노선으로 이어지는 커리큘럼</span></div>
@@ -244,24 +248,24 @@ footer b { color: #fff; }
   </div>
 </section>
 
-<section id="director" style="padding-top:0">
+<section id="method" class="method-sec">
   <div class="wrap">
-    <div class="director">
-      <img src="images/director-portrait.jpg" width="720" height="864" alt="김범수 원장 프로필 사진">
-      <div class="txt">
-        <span class="eyebrow">원장 소개</span>
-        <div class="name">김범수 <small>수학이 만드는 세상 원장</small></div>
-        <blockquote>“완성되지 않은 상태에서는 진도를 나가지 않습니다.”</blockquote>
-        <ul>
-          <li>2005년 김범수수학학원 개원, 20년 넘게 안양에서 대입 수학 지도</li>
-          <li>고2·고3 원장 직강: 내신, 수능, 수리논술</li>
-        </ul>
-      </div>
+    <div class="sec-head">
+      <span class="eyebrow">수만세 4단계 학습법</span>
+      <h2>찾고, 채우고, 설명하고, 다시 잡습니다</h2>
+      <p class="lead">초등부터 고3까지, 모든 반이 같은 원칙으로 수업합니다. 진도를 빨리 나가는 것보다 먼저, 비어 있는 곳을 찾아 채웁니다.</p>
     </div>
+    <div class="methods">
+      <div class="m"><h3>무료 입학 진단</h3><p>처음 오면 지금 학년까지의 개념 중 어디가 비어 있는지부터 확인합니다.</p></div>
+      <div class="m"><h3>빈틈 메우기</h3><p>진도보다 먼저 비어 있는 개념을 꼼꼼히 채우고 출발합니다.</p></div>
+      <div class="m"><h3>설명하는 수업</h3><p>문제를 맞히는 것으로 끝내지 않고, 왜 그렇게 풀었는지 말로 설명하게 합니다.</p></div>
+      <div class="m"><h3>오답 분석</h3><p>틀린 문제는 개념 부족인지, 해석 실수인지 원인을 나눠 다시 잡습니다.</p></div>
+    </div>
+    <p class="pledge">완성되지 않은 상태에서는 진도를 나가지 않습니다.</p>
   </div>
 </section>
 
-<section id="curriculum" style="padding-top:0">
+<section id="curriculum">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">학년별 커리큘럼</span>
@@ -273,28 +277,29 @@ footer b { color: #fff; }
       <div class="grade"><span class="tag">중1 ~ 중2</span><h3>중등부</h3><p>개별 진도로 중등 수학의 틀을 잡고, 시험 기간에는 학교별 내신 대비로 전환합니다.</p></div>
       <div class="grade hot"><span class="tag">중3 · 집중 모집</span><h3>예비 고1</h3><p>중3 내신과 고1 공통수학1·2를 함께 준비합니다. 수준별 반 편성.</p></div>
       <div class="grade"><span class="tag">공통수학1·2</span><h3>고1</h3><p>5등급제 내신에 맞춘 학교별 시험 분석. 학기 중 내신, 방학 중 다음 과목 선행.</p></div>
-      <div class="grade"><span class="tag">원장 직강</span><h3>고2</h3><p>대수, 미적분Ⅰ, 확률과 통계를 학교 편성 순서에 맞춰 내신과 수능 범위를 동시에 완성합니다.</p></div>
-      <div class="grade"><span class="tag">원장 직강</span><h3>고3</h3><p>바뀐 2028학년도 수능의 첫 세대. 3학년 내신, 수능 실전, 수리논술까지 한 곳에서.</p><div class="meta">대수 · 미적분Ⅰ · 확률과 통계</div></div>
+      <div class="grade"><span class="tag">내신 · 수능</span><h3>고2</h3><p>대수, 미적분Ⅰ, 확률과 통계를 학교 편성 순서에 맞춰 내신과 수능 범위를 동시에 완성합니다. 진로에 따라 미적분Ⅱ, 기하 내신도 지도합니다.</p></div>
+      <div class="grade"><span class="tag">수능 · 수리논술</span><h3>고3</h3><p>바뀐 2028학년도 수능의 첫 세대. 3학년 내신, 수능 실전, 수리논술까지 한 곳에서.</p><div class="meta subj"><span><i class="lbl sn">수능</i>대수, 미적분Ⅰ, 확률과 통계</span><span><i class="lbl ns">내신</i>미적분Ⅱ, 기하</span></div></div>
     </div>
     <div class="more"><a class="btn btn-navy" href="curriculum.html">2027 커리큘럼 자세히 보기 →</a></div>
   </div>
 </section>
 
-
-<section id="method" class="method-sec">
+<section id="director" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">수업 방식</span>
-      <h2>모든 학년에 공통으로</h2>
-      <p class="lead">진도를 빨리 나가는 것보다 먼저, 비어 있는 곳을 찾아 채웁니다.</p>
+    <div class="director">
+      <img src="images/director-portrait.jpg" width="720" height="864" alt="김범수 원장 프로필 사진">
+      <div class="txt">
+        <span class="eyebrow">대표 원장</span>
+        <div class="name">김범수 <small>수학이 만드는 세상 대표 원장</small></div>
+        <blockquote>“완성되지 않은 상태에서는 진도를 나가지 않습니다.”</blockquote>
+        <ul>
+          <li>수만세 4단계 학습법(진단 · 빈틈 메우기 · 설명 · 오답 분석) 설계</li>
+          <li>수학교육 석사</li>
+          <li>2005년 김범수수학학원 개원, 20년 넘게 안양에서 대입 수학 지도</li>
+          <li>고2·고3 원장 직강: 내신, 수능, 수리논술</li>
+        </ul>
+      </div>
     </div>
-    <div class="methods">
-      <div class="m"><h3>무료 입학 진단</h3><p>처음 오면 지금 학년까지의 개념 중 어디가 비어 있는지부터 확인합니다.</p></div>
-      <div class="m"><h3>빈틈 메우기</h3><p>진도보다 먼저 비어 있는 개념을 꼼꼼히 채우고 출발합니다.</p></div>
-      <div class="m"><h3>설명하는 수업</h3><p>문제를 맞히는 것으로 끝내지 않고, 왜 그렇게 풀었는지 말로 설명하게 합니다.</p></div>
-      <div class="m"><h3>오답 분석</h3><p>틀린 문제는 개념 부족인지, 해석 실수인지 원인을 나눠 다시 잡습니다.</p></div>
-    </div>
-    <p class="pledge">완성되지 않은 상태에서는 진도를 나가지 않습니다.</p>
   </div>
 </section>
 
