@@ -87,16 +87,17 @@ h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.4; }
 @media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; } }
 
 /* DIRECTOR */
-.director { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 32px; overflow: hidden; }
-.director img { width: 100%; height: auto; border-radius: 16px; }
-.director .txt { display: grid; gap: 14px; }
+.director { position: relative; display: grid; grid-template-columns: 1fr 47%; min-height: 0; aspect-ratio: 1600 / 820; background: #e9e1d6; border: 1px solid var(--line); border-radius: 24px; overflow: hidden; }
+.director img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+.director .txt { position: relative; grid-column: 2; align-self: center; display: grid; gap: 14px; padding: 32px 40px 32px 8px; color: #151a3e; }
 .director .name { font-size: 1.3rem; font-weight: 900; }
-.director .name small { font-size: .95rem; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.director .name small { font-size: .95rem; font-weight: 500; color: #4a4f72; margin-left: 6px; }
 .director blockquote { margin: 0; padding-left: 16px; border-left: 4px solid var(--yellow); font-size: 1.15rem; font-weight: 700; }
-.director ul { margin: 0; padding-left: 1.1em; color: var(--muted); }
-@media (max-width: 760px) {
-  .director { grid-template-columns: 1fr; padding: 20px; gap: 20px; }
-  .director img { width: 100%; max-width: 280px; }
+.director ul { margin: 0; padding-left: 1.1em; color: #3f4566; }
+@media (max-width: 900px) {
+  .director { display: block; aspect-ratio: auto; background: var(--card); }
+  .director img { position: static; display: block; height: auto; aspect-ratio: 4 / 5; object-position: 10% center; }
+  .director .txt { padding: 20px; }
 }
 
 /* CURRICULUM */
@@ -288,7 +289,7 @@ footer b { color: #fff; }
 <section id="director" style="padding-top:0">
   <div class="wrap">
     <div class="director">
-      <img src="images/director-portrait.jpg" width="720" height="864" alt="김범수 원장 프로필 사진">
+      <img src="images/director-wide.jpg" width="1600" height="820" alt="김범수 대표 원장 프로필 사진">
       <div class="txt">
         <span class="eyebrow">대표 원장</span>
         <div class="name">김범수 <small>수학이 만드는 세상 대표 원장</small></div>
