@@ -140,12 +140,16 @@ h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.4; }
 .method-sec { background: var(--navy); color: #fff; }
 .method-sec .eyebrow { color: var(--yellow); }
 .method-sec .lead { color: var(--hero-muted); }
-.methods { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: m; }
+.methods { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: m; }
 .m { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 24px; display: grid; gap: 8px; align-content: start; }
 .m::before { counter-increment: m; content: "0" counter(m); font-family: var(--font-display); color: var(--yellow); font-size: 1.6rem; line-height: 1; }
 .m p { color: var(--hero-muted); font-size: .95rem; }
+.care { margin-top: 16px; display: flex; gap: 24px; align-items: center; background: rgba(243,195,22,.1); border: 1px solid rgba(243,195,22,.45); border-radius: 16px; padding: 20px 24px; }
+.care b { font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--yellow); white-space: nowrap; }
+.care p { margin: 0; color: #fff; }
+@media (max-width: 640px) { .care { flex-direction: column; align-items: flex-start; gap: 6px; } }
 .pledge { margin-top: 32px; text-align: center; font-family: var(--font-display); font-size: clamp(1.2rem, 3vw, 1.6rem); color: var(--yellow); }
-@media (max-width: 860px) { .methods { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 960px) { .methods { grid-template-columns: 1fr 1fr; } .methods .m:last-child { grid-column: 1 / -1; } }
 @media (max-width: 480px) { .methods { grid-template-columns: 1fr; } }
 
 /* VIDEO + BLOG */
@@ -222,7 +226,7 @@ footer b { color: #fff; }
     <div>
       <span class="badge">2027 반 편성 상담 중</span>
       <h1>고3 대입까지<br><em>함께하는</em> 수학학원</h1>
-      <p>초등부터 고3까지 한 흐름으로. 진단으로 빈틈을 찾고, 채운 뒤에 진도를 나가는 <span style="white-space:nowrap">수만세 4단계 학습법</span>으로 지도합니다.</p>
+      <p>초등부터 고3까지 한 흐름으로. 진단으로 빈틈을 찾고, 채운 뒤에 진도를 나가는 <span style="white-space:nowrap">수만세 5단계 학습법</span>과 <span style="white-space:nowrap">1:1 개별관리 시스템</span>으로 지도합니다.</p>
       <div class="ctas">
         <a class="btn btn-yellow" href="tel:0314442223">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
@@ -253,16 +257,18 @@ footer b { color: #fff; }
 <section id="method" class="method-sec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">수만세 4단계 학습법</span>
-      <h2>찾고, 채우고, 설명하고, 다시 잡습니다</h2>
+      <span class="eyebrow">수만세 5단계 학습법</span>
+      <h2>찾고, 채우고, 설명하고, 다시 잡고, 생각을 키웁니다</h2>
       <p class="lead">초등부터 고3까지, 모든 반이 같은 원칙으로 수업합니다. 진도를 빨리 나가는 것보다 먼저, 비어 있는 곳을 찾아 채웁니다.</p>
     </div>
     <div class="methods">
       <div class="m"><h3>무료 입학 진단</h3><p>처음 오면 지금 학년까지의 개념 중 어디가 비어 있는지부터 확인합니다.</p></div>
-      <div class="m"><h3>빈틈 메우기</h3><p>진도보다 먼저 비어 있는 개념을 꼼꼼히 채우고 출발합니다.</p></div>
+      <div class="m"><h3>클리닉 시스템</h3><p>진도보다 먼저, 아이마다 부족한 개념을 맞춤형 문제로 꼼꼼히 채우고 출발합니다.</p></div>
       <div class="m"><h3>설명하는 수업</h3><p>문제를 맞히는 것으로 끝내지 않고, 왜 그렇게 풀었는지 말로 설명하게 합니다.</p></div>
       <div class="m"><h3>오답 분석</h3><p>틀린 문제는 개념 부족인지, 해석 실수인지 원인을 나눠 다시 잡습니다.</p></div>
+      <div class="m"><h3>수능 사고력 수업</h3><p>학교 시험의 변별력 문제와 수능 대비를 함께 하며, 다각도 문제 해결 능력을 배웁니다.</p></div>
     </div>
+    <div class="care"><b>1:1 개별관리 시스템</b><p>한 반 5명이어도 아이마다 부족한 부분은 다릅니다. 진단과 오답 기록을 통한 개개인 맞춤형 학습 체크로 취약한 부분을 완전히 채웁니다.</p></div>
     <p class="pledge">완성되지 않은 상태에서는 진도를 나가지 않습니다.</p>
   </div>
 </section>
@@ -295,7 +301,7 @@ footer b { color: #fff; }
         <div class="name">김범수 <small>수학이 만드는 세상 대표 원장</small></div>
         <blockquote>“완성되지 않은 상태에서는 진도를 나가지 않습니다.”</blockquote>
         <ul>
-          <li>수만세 4단계 학습법(진단 · 빈틈 메우기 · 설명 · 오답 분석) 설계</li>
+          <li>수만세 5단계 학습법(진단 · 클리닉 시스템 · 설명 · 오답 분석 · 수능 사고력)과 1:1 개별관리 시스템 설계</li>
           <li>수학교육 석사</li>
           <li>2005년 김범수수학학원 개원, 20년 넘게 안양에서 대입 수학 지도</li>
           <li>고2·고3 원장 직강: 내신, 수능, 수리논술</li>
