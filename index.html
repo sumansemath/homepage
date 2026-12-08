@@ -153,15 +153,6 @@ h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.4; }
 .reg { color: #e6e8f5; }
 
 /* METHOD */
-/* 원장 편지 */
-.letter { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--yellow); border-radius: 16px; padding: 32px; display: grid; gap: 16px; }
-.letter p { color: var(--fg); }
-.letter .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 4px 0; }
-.letter .pt { background: var(--bg); border-radius: 12px; padding: 18px; }
-.letter .pt b { display: block; font-family: var(--font-display); font-weight: 400; color: var(--navy); font-size: 1.1rem; margin-bottom: 6px; }
-.letter .pt span { color: var(--muted); font-size: .95rem; }
-.letter .sign { text-align: right; font-weight: 700; color: var(--navy-ink); }
-@media (max-width: 760px) { .letter { padding: 22px; } .letter .points { grid-template-columns: 1fr; } }
 .method-sec { background: var(--navy); color: #fff; }
 .method-sec .eyebrow { color: var(--yellow); }
 .method-sec .lead { color: var(--hero-muted); }
@@ -224,6 +215,21 @@ footer b { color: #fff; }
 @media (max-width: 760px) {
   .call-fab { display: flex; position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 60; width: 56px; height: 56px; border-radius: 50%; background: var(--yellow); color: #151a3e; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
 }
+/* 원장 편지 팝업 */
+.popup-bg { position: fixed; inset: 0; z-index: 100; background: rgba(21,26,62,.55); display: none; align-items: center; justify-content: center; padding: 16px; }
+.popup-bg.show { display: flex; }
+.popup { background: var(--card); border-radius: 18px; max-width: 520px; width: 100%; max-height: 88vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.popup-head { background: var(--navy); color: #fff; padding: 22px 24px 20px; border-bottom: 5px solid var(--yellow); }
+.popup-head .eyebrow { color: var(--yellow); }
+.popup-head h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; line-height: 1.35; margin-top: 6px; }
+.popup-body { padding: 20px 24px; overflow-y: auto; display: grid; gap: 12px; font-size: .97rem; }
+.popup-body ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+.popup-body li b { color: var(--navy); }
+.popup-body .sign { text-align: right; font-weight: 700; color: var(--navy-ink); }
+.popup-cta { display: block; text-align: center; margin: 4px 24px 16px; }
+.popup-foot { display: flex; border-top: 1px solid var(--line); }
+.popup-foot button { flex: 1; background: none; border: 0; padding: 14px; font: inherit; font-size: .92rem; cursor: pointer; color: var(--muted); }
+.popup-foot button + button { border-left: 1px solid var(--line); color: var(--fg); font-weight: 700; }
 </style>
 </head>
 <body>
@@ -294,27 +300,6 @@ footer b { color: #fff; }
     </div>
     <div class="care"><b>1:1 개별관리 시스템</b><p>한 반 5명이어도 아이마다 부족한 부분은 다릅니다. 진단과 오답 기록을 통한 개개인 맞춤형 학습 체크로 취약한 부분을 완전히 채웁니다.</p></div>
     <p class="pledge">완성되지 않은 상태에서는 진도를 나가지 않습니다.</p>
-  </div>
-</section>
-
-<section id="letter">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">원장 편지</span>
-      <h2>코로나로 비어 버린 공부, AI 시대에는 다시 채우는 힘이 경쟁력입니다</h2>
-    </div>
-    <div class="letter">
-      <p>코로나 시기에 학교를 다닌 아이들은 중요한 기초 단원을 제대로 다지지 못하고 지나온 경우가 많습니다. 그런데 이제는 AI가 문제를 대신 풀어 주는 시대까지 왔습니다. 아이도 학부모님도 불안한 것이 당연합니다.</p>
-      <p>그래도 저는 희망을 이야기하고 싶습니다. 답은 AI가 낼 수 있지만, 무엇을 물어야 할지 알고 그 답이 맞는지 가려내는 일은 기초가 탄탄한 사람만 할 수 있기 때문입니다.</p>
-      <div class="points">
-        <div class="pt"><b>빈 곳은 다시 채울 수 있습니다</b><span>그 시기를 지난 세대 모두의 일이지 아이 탓이 아닙니다. 어디가 비었는지만 알면 생각보다 빨리 따라잡습니다.</span></div>
-        <div class="pt"><b>AI를 잘 쓰는 힘은 기초에서 나옵니다</b><span>계산기가 나와도 수학이 사라지지 않았듯, AI를 제대로 부리는 사람은 원리를 아는 사람입니다.</span></div>
-        <div class="pt"><b>끝까지 풀어 본 경험이 실력입니다</b><span>문제 하나를 스스로 끝까지 해결해 본 경험이 앞으로 가장 귀한 힘이 됩니다.</span></div>
-      </div>
-      <p>그래서 수만세는 진도보다 먼저 비어 있는 곳을 찾고, 작은 성공을 쌓게 하고, AI는 답을 베끼는 데가 아니라 풀이를 점검하는 데 쓰도록 가르칩니다. 늦었다고 생각하지 마세요. 지금 채우는 공부가 가장 앞선 공부입니다.</p>
-      <p class="sign">수학이 만드는 세상 원장 김범수</p>
-    </div>
-    <div class="more"><a class="btn btn-navy" href="tel:0314442223">무료 입학 진단 상담 031-444-2223</a></div>
   </div>
 </section>
 
@@ -425,6 +410,53 @@ footer b { color: #fff; }
   menu.addEventListener('click', function (e) {
     if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
   });
+})();
+</script>
+<div class="popup-bg" id="letterPopup" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+  <div class="popup">
+    <div class="popup-head">
+      <span class="eyebrow">원장 편지</span>
+      <h2 id="letterTitle">코로나로 비어 버린 공부,<br>AI 시대에는 다시 채우는 힘이 경쟁력입니다</h2>
+    </div>
+    <div class="popup-body">
+      <p>코로나 시기를 지난 아이들은 기초 단원이 비어 있는 경우가 많은데, 이제는 AI가 문제까지 풀어 주는 시대가 되었습니다. 불안하신 마음, 충분히 이해합니다.</p>
+      <p>그래도 희망은 분명합니다. 답은 AI가 낼 수 있지만, 무엇을 물어야 할지 알고 그 답이 맞는지 가려내는 일은 기초가 탄탄한 아이만 할 수 있습니다.</p>
+      <ul>
+        <li><b>빈 곳은 다시 채울 수 있습니다.</b> 어디가 비었는지만 알면 생각보다 빨리 따라잡습니다.</li>
+        <li><b>AI를 잘 쓰는 힘은 기초에서 나옵니다.</b> 원리를 아는 사람이 AI를 제대로 부립니다.</li>
+        <li><b>끝까지 풀어 본 경험이 실력입니다.</b> 스스로 해결해 본 경험은 AI가 대신 만들어 줄 수 없습니다.</li>
+      </ul>
+      <p>늦었다고 생각하지 마세요. 지금 채우는 공부가 가장 앞선 공부입니다.</p>
+      <p class="sign">수학이 만드는 세상 원장 김범수</p>
+    </div>
+    <a class="btn btn-navy popup-cta" href="tel:0314442223">무료 입학 진단 상담 031-444-2223</a>
+    <div class="popup-foot">
+      <button type="button" data-close="today">오늘 하루 보지 않기</button>
+      <button type="button" data-close="now">닫기</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var KEY = 'sumanse-letter-hide-until';
+  var pop = document.getElementById('letterPopup');
+  var until = 0;
+  try { until = Number(localStorage.getItem(KEY)) || 0; } catch (e) {}
+  if (Date.now() < until) return;
+  pop.classList.add('show');
+  function close(today) {
+    pop.classList.remove('show');
+    if (today) {
+      var t = new Date(); t.setHours(24, 0, 0, 0);
+      try { localStorage.setItem(KEY, String(t.getTime())); } catch (e) {}
+    }
+  }
+  pop.addEventListener('click', function (e) {
+    if (e.target === pop) return close(false);
+    var b = e.target.closest('[data-close]');
+    if (b) close(b.getAttribute('data-close') === 'today');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(false); });
 })();
 </script>
 </body>
