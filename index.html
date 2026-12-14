@@ -458,17 +458,16 @@ footer b { color: #fff; }
 <div class="popup-bg" id="letterPopup" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
   <div class="popup">
     <div class="popup-head">
-      <span class="eyebrow">중3 · 예비 고1 · 2027 반 편성 상담 중</span>
-      <h2 id="letterTitle">앞으로의 세상은<br>수학이 지배합니다</h2>
+      <span class="eyebrow">2027 겨울방학 모집 · 초등~고3</span>
+      <h2 id="letterTitle">겨울방학,<br>빈틈을 채우는 시간</h2>
     </div>
     <div class="popup-body">
-      <p>깨어 있는 사고는 아직 AI가 만들어 줄 수 없습니다.<br>그 사고력은 사람에게서 전수받습니다.</p>
-      <p class="key">수학이 만드는 세상은<br>AI 시대를 준비하는 사고력 수학을 가르칩니다.</p>
+      <p>무료 입학 진단으로 비어 있는 단원부터 찾습니다.<br>완성되지 않은 상태에서는 진도를 나가지 않습니다.</p>
+      <p class="key">예비 중2 ~ 예비 고3 주 4일 집중반<br><span style="font-weight:400">정규 주 2회 + 방학 특강 주 2회 (6주)</span></p>
+      <p class="key">초등부 · 예비 중1 정규 수업<br><span style="font-weight:400">1:1 개별관리, 아이 속도대로</span></p>
     </div>
     <div class="popup-ctas">
       <a class="btn btn-navy" href="tel:0314442223">무료 입학 진단 상담 031-444-2223</a>
-      <a class="btn btn-line" href="#letter" data-close="now">학부모님께 드리는 글 전문 읽기</a>
-      <span class="hours">밤 10시까지 상담 가능</span>
     </div>
     <div class="popup-foot">
       <button type="button" data-close="today">오늘 하루 보지 않기</button>
@@ -478,7 +477,7 @@ footer b { color: #fff; }
 </div>
 <script>
 (function () {
-  var KEY = 'sumanse-letter-hide-until';
+  var KEY = 'sumanse-winter-hide-until';
   var pop = document.getElementById('letterPopup');
   var until = 0;
   try { until = Number(localStorage.getItem(KEY)) || 0; } catch (e) {}
